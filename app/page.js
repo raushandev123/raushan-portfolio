@@ -6,7 +6,7 @@ const LINKEDIN = "https://linkedin.com/in/raushan-kumara6121917a";
 const RESUME = "/Raushan_Kumar_Senior_Full_Stack_AI_Engineer.pdf";
 const PHONE = "+919354776703";
 const PHONE_TEXT = "+91 93547 76703";
-const stats = [["4+", "years in software"], ["5+", "engineers led"], ["80%+", "test coverage in CI"], ["US · UK · HK", "client regions"]];
+const stats = [["5+", "years in software"], ["5+", "engineers led"], ["80%+", "test coverage in CI"], ["US · UK · HK", "client regions"]];
 
 const focus = [
   ["Production RAG", "LangChain pipelines over Claude, Gemini and OpenAI with vector search, semantic reranking and prompt templates for grounded answers on large document sets."],
@@ -49,12 +49,21 @@ const jobs = [
       "Built event-driven ingestion with DynamoDB Streams and Lambda for embeddings and index sync.",
       "Secured multi-tenant auth with Cognito user pools, MFA and IAM role mapping.",
       "Raised test coverage above 80% with Jest and Cypress in CI; mentor 5+ remote engineers."] },
-  { role: "Full Stack Engineer", co: "Web mingo · Remote", when: "Oct 2022 – Jan 2024",
+  { role: "Senior Full Stack & AI Engineer", co: "Web mingo · Remote", when: "Oct 2022 – Jan 2024",
     pts: ["Added AI automation for document processing and workflows.",
       "Built enterprise apps with React, Redux, Next.js, Node.js and Python for UK insurance clients.",
       "Migrated monoliths to AWS serverless (Lambda, API Gateway, DynamoDB, S3), lowering infra cost.",
       "Integrated Guidewire ClaimCenter and PolicyCenter with GDPR-aware data handling.",
       "Built Python, NumPy and Pandas analytics pipelines; wrote Jest and Cypress suites in GitHub Actions."] },
+       { role: "Full Stack Engineer", co: "Technoprofiles Pvt. Ltd. · Remote", when: "Nov 2021 – Sep 2022",
+    pts: ["Developed responsive business websites and web applications using  NodeJs, Python, PHP, Laravel, JavaScript and React.",
+    "Built RESTful APIs and backend services to support dynamic applications and third-party integrations.",
+    "Designed and optimized MySQL databases, improving query performance and application responsiveness.",
+    "Integrated Google Maps APIs, payment gateways and external services to enhance application functionality.",
+    "Developed admin dashboards, user management modules and role-based access control systems.",
+    "Implemented secure authentication, form validation and server-side business logic.",
+    "Managed application deployment, domain configuration, hosting environments and production troubleshooting.",
+    "Collaborated with designers and developers to deliver scalable, maintainable and client-focused web solutions."] },
 ];
 
 const skills = [
