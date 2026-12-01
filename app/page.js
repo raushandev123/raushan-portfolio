@@ -6,7 +6,7 @@ const LINKEDIN = "https://linkedin.com/in/raushan-kumara6121917a";
 const RESUME = "/Raushan_Kumar_Senior_Full_Stack_AI_Engineer.pdf";
 const PHONE = "+919354776703";
 const PHONE_TEXT = "+91 93547 76703";
-const stats = [["5+", "years in software"], ["5+", "engineers led"], ["80%+", "test coverage in CI"], ["US · UK · HK", "client regions"]];
+const stats = [["6", "years in software"], ["5+", "engineers led"], ["80%+", "test coverage in CI"], ["US · UK · HK", "client regions"]];
 
 const focus = [
   ["Production RAG", "LangChain pipelines over Claude, Gemini and OpenAI with vector search, semantic reranking and prompt templates for grounded answers on large document sets."],
@@ -55,7 +55,7 @@ const jobs = [
       "Migrated monoliths to AWS serverless (Lambda, API Gateway, DynamoDB, S3), lowering infra cost.",
       "Integrated Guidewire ClaimCenter and PolicyCenter with GDPR-aware data handling.",
       "Built Python, NumPy and Pandas analytics pipelines; wrote Jest and Cypress suites in GitHub Actions."] },
-       { role: "Full Stack Engineer", co: "Technoprofiles Pvt. Ltd. · Remote", when: "Nov 2021 – Sep 2022",
+       { role: "Full Stack Engineer", co: "Technoprofiles Pvt. Ltd. · Remote", when: "Feb 2021 – Sep 2022",
     pts: ["Developed responsive business websites and web applications using  NodeJs, Python, PHP, Laravel, JavaScript and React.",
     "Built RESTful APIs and backend services to support dynamic applications and third-party integrations.",
     "Designed and optimized MySQL databases, improving query performance and application responsiveness.",
