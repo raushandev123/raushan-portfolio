@@ -1,7 +1,7 @@
 import Trace from "./Trace";
 import Header from "./Header";
 
-const EMAIL = "raushnk09052000@gmail.com";
+const EMAIL = "raushank09052000@gmail.com";
 const LINKEDIN = "https://linkedin.com/in/raushan-kumara6121917a";
 const RESUME = "/Raushan_Kumar_Senior_Full_Stack_AI_Engineer.pdf";
 const PHONE = "+919354776703";
